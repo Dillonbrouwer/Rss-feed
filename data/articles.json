@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC World",
+    "author": null,
+    "published": "2026-11-29T21:25:49+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+    "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T21:14:23+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+    "title": "Egypt football fans pay tribute to victims of road tragedy",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T21:13:20+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+    "title": "Harry Styles fan injured after falling from balcony at concert",
+    "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC World",
+    "author": null,
+    "published": "2026-11-29T21:00:57+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+    "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T20:55:32+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+    "title": "Regulators seize United Fidelity Bank in biggest US bank failure since 2024",
+    "link": "https://www.theguardian.com/us-news/2026/nov/29/united-fidelity-bank-seized",
+    "outlet": "The Guardian",
+    "author": "Edward Helmore",
+    "published": "2026-11-29T20:53:16+00:00",
+    "first_seen": "2026-11-29T22:00:51.849686+00:00",
+    "excerpt": "US treasury division that regulates banks says it was in ‘unsafe or unsound condition to transact business’ Federal regulators seized and shut down United Fidelity Bank, a small regional lender with branches in four states and the US Virgin Islands, making it the seventh US bank failure of 2026.…",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
     "id": "https://aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
     "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
     "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
