@@ -1,5 +1,101 @@
 [
   {
+    "id": "https://aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+    "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+    "link": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T10:38:29+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+    "title": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+    "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/myanmar-nationalists-protest-icj-ruling-on-rohingya-genocide?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T10:35:29+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Myanmar nationalists protest ICJ ruling on Rohingya genocide",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+    "title": "Israeli West Bank settler industries are strangling the Palestinian economy",
+    "link": "https://www.aljazeera.com/features/2026/11/29/israeli-west-bank-settler-industries-are-strangling-the-palestinian-economy?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T10:29:24+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Settler industrial zones in the occupied West Bank are crippling Palestinian business and farming.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "title": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+    "link": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T10:19:27+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "A send-off ceremony was held for the departing troops, with Pakistan defence minister and Saudi ambassador attending.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+    "title": "Philippine families seek justice as Duterte’s ICC trial set to open",
+    "link": "https://www.aljazeera.com/news/2026/11/29/philippine-families-seek-justice-as-dutertes-icc-trial-set-to-open?traffic_source=rss",
+    "outlet": "Al Jazeera",
+    "author": null,
+    "published": "2026-11-29T10:15:23+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Ex-president due in court for first day of trial for crimes against humanity in relation to deadly crackdown on drugs.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+    "title": "Labour consider charging licence fee to Netflix viewers, reports say – UK politics live",
+    "link": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+    "outlet": "The Guardian",
+    "author": "Frances Mao",
+    "published": "2026-11-29T10:00:24+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Subscribers to streaming services may have to pay £180 annual fee in Labour bid to boost BBC finances Currently, only people who watch live TV or the BBC’s iPlayer have to pay the fee. Lisa Nandy, the culture secretary, is preparing to publish proposed changes to the licence fee that will force…",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+    "title": "Kremlin using sport to legitimise aggression, says Estonia PM as he pushes for EU ban on Russian athletes",
+    "link": "https://www.theguardian.com/world/2026/nov/29/kremlin-using-sport-legitimise-aggression-estonia-pm-pushes-for-eu-ban-russian-athletes",
+    "outlet": "The Guardian",
+    "author": "Jennifer Rankin in Brussels",
+    "published": "2026-11-29T10:00:06+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Russia has made a creeping return to international sport while continuing to bombard Ukraine and launching hybrid attacks across Europe The European Union has been urged by Estonia’s leader to ban Russians from taking part in sports events that he says are used by the Kremlin to “legitimise” its…",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+    "title": "5 ways states could expand voting access after Democrats' election gains",
+    "link": "https://www.npr.org/2026/11/29/nx-s1-6047662/state-voting-changes-democrats",
+    "outlet": "NPR",
+    "author": "Ashley Lopez",
+    "published": "2026-11-29T10:00:00+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Democratic wins in states like Arizona, Pennsylvania and Wisconsin could usher in efforts to expand voting rights and ballot access across the country.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
     "id": "https://aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
     "title": "Spain elections live: Polls open in country’s snap general election",
     "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-elections-live-polls-open-in-countrys-snap-general-election?traffic_source=rss",
@@ -80,6 +176,18 @@
     "published": "2026-11-29T08:45:43+00:00",
     "first_seen": "2026-11-29T10:05:44.518225+00:00",
     "excerpt": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "title": "Why Spain's election is so important",
+    "link": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC World",
+    "author": null,
+    "published": "2026-11-29T08:41:47+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
     "tags": [],
     "also_reported_by": []
   },
@@ -480,6 +588,18 @@
     "also_reported_by": []
   },
   {
+    "id": "https://bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+    "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
+    "link": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC World",
+    "author": null,
+    "published": "2026-11-29T00:58:01+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
     "id": "https://aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
     "title": "Can the US regain influence in the Sahel?",
     "link": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
@@ -512,6 +632,18 @@
     "published": "2026-11-29T00:15:37+00:00",
     "first_seen": "2026-11-29T04:13:59.529482+00:00",
     "excerpt": "Video captures the moment a magnitude 5.0 earthquake forced a Delta Air Lines flight to abort its landing.",
+    "tags": [],
+    "also_reported_by": []
+  },
+  {
+    "id": "https://bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+    "title": "Reform or tearing up a promise? The row over the Irish 'triple lock' explained",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dvel21em8o?at_medium=RSS&at_campaign=rss",
+    "outlet": "BBC World",
+    "author": null,
+    "published": "2026-11-29T00:01:11+00:00",
+    "first_seen": "2026-11-29T11:03:28.559488+00:00",
+    "excerpt": "Plans to change the triple lock have become some of the most controversial government proposals in recent times.",
     "tags": [],
     "also_reported_by": []
   },
